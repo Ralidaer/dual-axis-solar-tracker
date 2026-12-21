@@ -7,7 +7,7 @@ An Arduino-based, dual-axis solar tracker built to test how panel orientation af
   <a href="prototype/photos/IMG_20211128_143635.jpg"><img src="docs/images/controller-board.jpg" width="420" alt="Prototype controller PCB wired to the tracker components during assembly"></a>
 </p>
 
-https://user-images.githubusercontent.com/92920833/138950048-f2738cb1-5066-4342-91d9-b7f5de5a17e9.mp4
+https://github.com/user-attachments/assets/f544daa7-3ade-4342-8d4e-db44d3a34425
 
 [Download the time-lapse](docs/media/tracker-timelapse.mp4) · [Build photos](prototype/photos/) · [Example power comparison](measurement-system/measurements/2023-08-15/power.png)
 
